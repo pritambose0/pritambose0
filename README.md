@@ -70,14 +70,14 @@ My experience spans full-stack development, backend engineering, database design
 
 <div align="center">
 
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=pritambose0&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&include_all_commits=true&count_private=true&hide_rank=true&custom_title=GitHub%20Statistics" alt="GitHub Statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pritambose0&layout=compact&langs_count=6&card_width=320&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&custom_title=Most%20Used%20Languages" alt="Most Used Languages" />
+  <img height="200" src="https://github-readme-stats.vercel.app/api?username=pritambose0&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&include_all_commits=true&count_private=true&hide_rank=true&custom_title=GitHub%20Statistics" alt="GitHub Statistics" />
+  <img height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pritambose0&layout=compact&langs_count=6&card_width=320&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&custom_title=Most%20Used%20Languages" alt="Most Used Languages" />
 
 </div>
 
 <div align="center">
 
-  <img width="75%" src="https://streak-stats.demolab.com?user=pritambose0&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
+  <img width="60%" src="https://streak-stats.demolab.com?user=pritambose0&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak" />
 
 </div>
 
