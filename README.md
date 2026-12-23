@@ -81,12 +81,6 @@ My experience spans full-stack development, backend engineering, database design
 
 </div>
 
-<div align="center">
-
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pritambose0&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&area_color=2563EB&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity" />
-
-</div>
-
 ---
 
 <div align="center">
@@ -95,7 +89,7 @@ My experience spans full-stack development, backend engineering, database design
 
   <br/><br/>
 
-  <a href="mailto:pritambose040@gmail.com">
+  <a href="mailto:pritambose099@gmail.com">
     <img src="https://img.shields.io/badge/Let's_Connect-2563EB?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 
